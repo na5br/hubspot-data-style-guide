@@ -322,11 +322,15 @@ has_consent
 can_purchase
 ```
 
+Em listas de cidades ou localidades, preserve artigos, preposições e outras palavras que compõem o nome oficial. A regra de remover palavras auxiliares dispensáveis não se aplica a esses nomes; veja os exemplos em [Opções das propriedades](#opções-das-propriedades).
+
 ## Opções das propriedades
 
 O rótulo de uma opção deve ser legível para o usuário. Seu valor interno deve ser estável e adequado para utilização em integrações.
 
 Ao definir novos valores internos de opções, aplique as mesmas convenções de idioma e normalização dos nomes internos: letras minúsculas, separação por `_`, remoção de acentos, expansão de abreviações comuns, interpretação de símbolos e união dos componentes de termos com hífen. Por exemplo, o rótulo **Pré-venda** pode usar o valor interno `prevenda`.
+
+Em opções de uma lista de cidades ou localidades, mantenha todas as palavras que integram o nome oficial, inclusive artigos e preposições. Normalize apenas a grafia do valor interno: **Rio de Janeiro** → `rio_de_janeiro` e **São José dos Campos** → `sao_jose_dos_campos`. Aplique o mesmo critério a nomes em inglês, como **Isle of Palms** (EUA) → `isle_of_palms` e **The Entrance North** (Austrália) → `the_entrance_north`. Preserve a grafia completa, com acentos quando houver, no rótulo.
 
 Prefira valores internos próximos do texto do rótulo. Para **Pagamento mensal**, a primeira escolha é `pagamento_mensal`. A forma `mensal` também é aceitável quando o contexto da propriedade preserva o significado, mas deve ser uma escolha deliberada e consistente entre as opções, registrada no Dicionário de Dados.
 
